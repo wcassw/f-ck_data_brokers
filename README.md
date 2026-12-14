@@ -357,3 +357,16 @@ python fuck_data_brokers.py persona run tractor
 It is not a perfect answer. It cannot change a record a broker holds under your name, and nobody can measure how much it muddies the rest. Ads and prices on your connection may start to follow the persona, so pick a harmless one. The letters delete. This is noise.
 
 [![f-ck_data_brokers MCP server](https://glama.ai/mcp/servers/gary23w/f-ck_data_brokers/badges/score.svg)](https://glama.ai/mcp/servers/gary23w/f-ck_data_brokers)
+
+
+## Docker
+
+'''
+docker compose run --rm data-brokers
+
+grep -RInE \
+'exec\(|eval\(|os\.system|subprocess|shell=True|pickle|marshal|ctypes' \
+src/
+
+
+'''
